@@ -200,7 +200,7 @@ async def delete_parkour_error(ctx, error):
         await ctx.respond("You're not an admin")
 
 from commands.parkour_submit import submit_parkour_impl
-@parkour.command(guilds_ids=guilds, name="submit", description="Remove records from the database")
+@parkour.command(guilds_ids=guilds, name="submit", description="Submit a Parkour record, it should appear in the queue!")
 async def submit_parkour(ctx: discord.ApplicationContext,
                          platform=Option(str, "Platform type", choices=['Java', 'Bedrock']),
                          mode=Option(str, "Simple, Easy, Medium, ...", autocomplete=discord.utils.basic_autocomplete(get_modes)),
